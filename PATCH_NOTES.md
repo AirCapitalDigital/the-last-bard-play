@@ -2,6 +2,7 @@
 
 Newest first. Each release also has its own file in `docs/patch_notes/`.
 
+- [Alpha 0.5.17.9](patch_notes/v0.5.17.9-alpha.md): walk into the Practice Yard.
 - [Alpha 0.5.17.8](patch_notes/v0.5.17.8-alpha.md): enemy dummies in the Practice Yard.
 - [Alpha 0.5.17.7](patch_notes/v0.5.17.7-alpha.md): Tharrun and the Kiln Matron hit harder, the Ashstorm Wake, set looks earned by full sets.
 - [Alpha 0.5.17.6](patch_notes/v0.5.17.6-alpha.md): What's New shows one entry per update.

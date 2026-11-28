@@ -2,6 +2,7 @@
 
 Newest first. Each release also has its own file in `docs/patch_notes/`.
 
+- [Alpha 0.5.17.7](patch_notes/v0.5.17.7-alpha.md): Tharrun and the Kiln Matron hit harder, the Ashstorm Wake, set looks earned by full sets.
 - [Alpha 0.5.17.6](patch_notes/v0.5.17.6-alpha.md): What's New shows one entry per update.
 - [Alpha 0.5.17.5](patch_notes/v0.5.17.5-alpha.md): a Crescendo every Crucible boss wave, Lullaby reworked, Slag Slug fix.
 - [Alpha 0.5.17.4](patch_notes/v0.5.17.4-alpha.md): challenges ask first, a tournament Practice Yard, the Tally Stone holds the fastest clears.

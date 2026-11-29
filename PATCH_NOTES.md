@@ -2,6 +2,7 @@
 
 Newest first. Each release also has its own file in `docs/patch_notes/`.
 
+- [Alpha 0.5.18.5](patch_notes/v0.5.18.5-alpha.md): fixes a save-wiping bug, save backups, online backup with a recovery code, export / import.
 - [Alpha 0.5.18.4](patch_notes/v0.5.18.4-alpha.md): smoother townsfolk who pass each other and work at their own spots.
 - [Alpha 0.5.18.3](patch_notes/v0.5.18.3-alpha.md): the Journal moves beside your tent, clear paths all round the Sanctuary.
 - [Alpha 0.5.18.2](patch_notes/v0.5.18.2-alpha.md): matching gates, Practice Yard dummy settings, a smoother late game.

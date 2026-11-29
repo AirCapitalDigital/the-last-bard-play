@@ -2,6 +2,7 @@
 
 Newest first. Each release also has its own file in `docs/patch_notes/`.
 
+- [Alpha 0.5.18.7](patch_notes/v0.5.18.7-alpha.md): new quarters build themselves before your eyes.
 - [Alpha 0.5.18.6](patch_notes/v0.5.18.6-alpha.md): walk onto the stage, a grander harp altar, open plots, landmarks block foes.
 - [Alpha 0.5.18.5](patch_notes/v0.5.18.5-alpha.md): fixes a save-wiping bug, save backups, online backup with a recovery code, export / import.
 - [Alpha 0.5.18.4](patch_notes/v0.5.18.4-alpha.md): smoother townsfolk who pass each other and work at their own spots.

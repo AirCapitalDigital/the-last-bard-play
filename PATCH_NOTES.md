@@ -2,6 +2,7 @@
 
 Newest first. Each release also has its own file in `docs/patch_notes/`.
 
+- [Alpha 0.5.18.3](patch_notes/v0.5.18.3-alpha.md): the Journal moves beside your tent, clear paths all round the Sanctuary.
 - [Alpha 0.5.18.2](patch_notes/v0.5.18.2-alpha.md): matching gates, Practice Yard dummy settings, a smoother late game.
 - [Alpha 0.5.18.1](patch_notes/v0.5.18.1-alpha.md): wider gates, no invisible wall by the Archive, harp highlight and corner tower fixed.
 - [Alpha 0.5.18.0 "The Sanctuary Grows"](patch_notes/v0.5.18.0-alpha.md): six new quarters, a castle wall round all of it, townsfolk.

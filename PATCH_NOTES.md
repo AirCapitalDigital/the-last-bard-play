@@ -2,6 +2,7 @@
 
 Newest first. Each release also has its own file in `docs/patch_notes/`.
 
+- [Alpha 0.5.18.1](patch_notes/v0.5.18.1-alpha.md): wider gates, no invisible wall by the Archive, harp highlight and corner tower fixed.
 - [Alpha 0.5.18.0 "The Sanctuary Grows"](patch_notes/v0.5.18.0-alpha.md): six new quarters, a castle wall round all of it, townsfolk.
 - [Alpha 0.5.17.9](patch_notes/v0.5.17.9-alpha.md): walk into the Practice Yard.
 - [Alpha 0.5.17.8](patch_notes/v0.5.17.8-alpha.md): enemy dummies in the Practice Yard.

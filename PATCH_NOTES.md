@@ -2,6 +2,7 @@
 
 Newest first. Each release also has its own file in `docs/patch_notes/`.
 
+- [Alpha 0.5.18.12](patch_notes/v0.5.18.12-alpha.md): the floor glow removed, Metal graphics on iPhone.
 - [Alpha 0.5.18.11](patch_notes/v0.5.18.11-alpha.md): a smoother first fight and tour, corrected tips.
 - [Alpha 0.5.18.10](patch_notes/v0.5.18.10-alpha.md): a new studio intro, tasks one chapter at a time, the Journal's Tasks page.
 - [Alpha 0.5.18.9](patch_notes/v0.5.18.9-alpha.md): survivors arrive, the campus opens, the Collection moves to the Hall of Trophies.

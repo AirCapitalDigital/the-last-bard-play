@@ -2,6 +2,7 @@
 
 Newest first. Each release also has its own file in `docs/patch_notes/`.
 
+- [Alpha 0.5.18.14](patch_notes/v0.5.18.14-alpha.md): the in-run display fits tablets and 4:3 screens.
 - [Alpha 0.5.18.13](patch_notes/v0.5.18.13-alpha.md): smaller title screen notes beside the bard.
 - [Alpha 0.5.18.12](patch_notes/v0.5.18.12-alpha.md): the floor glow removed, Metal graphics on iPhone.
 - [Alpha 0.5.18.11](patch_notes/v0.5.18.11-alpha.md): a smoother first fight and tour, corrected tips.

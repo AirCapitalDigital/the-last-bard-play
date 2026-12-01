@@ -2,6 +2,7 @@
 
 Newest first. Each release also has its own file in `docs/patch_notes/`.
 
+- [Alpha 0.5.18.16](patch_notes/v0.5.18.16-alpha.md): pictures for loading tips, blended challenger lairs, Sanctuary fixes.
 - [Alpha 0.5.18.15](patch_notes/v0.5.18.15-alpha.md): safer save codes and backups, more private crash logs.
 - [Alpha 0.5.18.14](patch_notes/v0.5.18.14-alpha.md): the in-run display fits tablets and 4:3 screens.
 - [Alpha 0.5.18.13](patch_notes/v0.5.18.13-alpha.md): smaller title screen notes beside the bard.

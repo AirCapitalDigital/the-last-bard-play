@@ -2,6 +2,7 @@
 
 Newest first. Each release also has its own file in `docs/patch_notes/`.
 
+- [Alpha 0.5.18.17](patch_notes/v0.5.18.17-alpha.md): the Winter Festival across the whole Sanctuary, snowfall.
 - [Alpha 0.5.18.16](patch_notes/v0.5.18.16-alpha.md): pictures for loading tips, blended challenger lairs, Sanctuary fixes.
 - [Alpha 0.5.18.15](patch_notes/v0.5.18.15-alpha.md): safer save codes and backups, more private crash logs.
 - [Alpha 0.5.18.14](patch_notes/v0.5.18.14-alpha.md): the in-run display fits tablets and 4:3 screens.

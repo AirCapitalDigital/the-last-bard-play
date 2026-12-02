@@ -2,6 +2,7 @@
 
 Newest first. Each release also has its own file in `docs/patch_notes/`.
 
+- [Alpha 0.5.18.20](patch_notes/v0.5.18.20-alpha.md): relaxed mode chip and reminder, boost math shown for fusions, clearer save page, longer camp scenes, leaderboard retries.
 - [Alpha 0.5.18.19](patch_notes/v0.5.18.19-alpha.md): NEW tags on won titles, the Collection stays by the armory.
 - [Alpha 0.5.18.18](patch_notes/v0.5.18.18-alpha.md): the first-run tour's examples are never hidden behind scenery.
 - [Alpha 0.5.18.17](patch_notes/v0.5.18.17-alpha.md): the Winter Festival across the whole Sanctuary, snowfall.

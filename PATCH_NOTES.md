@@ -2,6 +2,7 @@
 
 Newest first. Each release also has its own file in `docs/patch_notes/`.
 
+- [Alpha 0.5.19.4](patch_notes/v0.5.19.4-alpha.md): live leaderboard on the title, Pip walks, controller song skip and buttons, Crescendo lesson shows your pick.
 - [Alpha 0.5.19.3](patch_notes/v0.5.19.3-alpha.md): Andy's milestones count from his arrival, no Marks from trophies, Trophy Hunter only during a hunt.
 - [Alpha 0.5.19.2](patch_notes/v0.5.19.2-alpha.md): cleaner background logs.
 - [Alpha 0.5.19.1](patch_notes/v0.5.19.1-alpha.md): the Preview magnifier on every clip card, quick clip fades, one zoom for every clip.

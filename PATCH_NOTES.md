@@ -2,6 +2,7 @@
 
 Newest first. Each release also has its own file in `docs/patch_notes/`.
 
+- [Alpha 0.5.19.7](patch_notes/v0.5.19.7-alpha.md): Dabble gives dodge chance, leaving the app from the gear page no longer starts a run.
 - [Alpha 0.5.19.6](patch_notes/v0.5.19.6-alpha.md): the Mirror in categories, controller button icons, the leaderboard's sheets lie on the board.
 - [Alpha 0.5.19.5](patch_notes/v0.5.19.5-alpha.md): the fusion task counts every same-family fusion, LB shows / hides tasks on a controller.
 - [Alpha 0.5.19.4](patch_notes/v0.5.19.4-alpha.md): live leaderboard on the title, Pip walks, controller song skip and buttons, Crescendo lesson shows your pick.

@@ -2,6 +2,7 @@
 
 Newest first. Each release also has its own file in `docs/patch_notes/`.
 
+- [Alpha 0.5.19.1](patch_notes/v0.5.19.1-alpha.md): the Preview magnifier on every clip card, quick clip fades, one zoom for every clip.
 - [Alpha 0.5.19.0](patch_notes/v0.5.19.0-alpha.md): "Seen in Action": weapon and Crescendo clips on the cards, your build beside the cards, favourite songs, new achievements, iCloud saves.
 - [Alpha 0.5.18.21](patch_notes/v0.5.18.21-alpha.md): every boost named on weapon, fusion and evolution cards.
 - [Alpha 0.5.18.20](patch_notes/v0.5.18.20-alpha.md): relaxed mode chip and reminder, boost math shown for fusions, clearer save page, longer camp scenes, leaderboard retries.

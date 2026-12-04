@@ -2,6 +2,7 @@
 
 Newest first. Each release also has its own file in `docs/patch_notes/`.
 
+- [Alpha 0.5.19.3](patch_notes/v0.5.19.3-alpha.md): Andy's milestones count from his arrival, no Marks from trophies, Trophy Hunter only during a hunt.
 - [Alpha 0.5.19.2](patch_notes/v0.5.19.2-alpha.md): cleaner background logs.
 - [Alpha 0.5.19.1](patch_notes/v0.5.19.1-alpha.md): the Preview magnifier on every clip card, quick clip fades, one zoom for every clip.
 - [Alpha 0.5.19.0](patch_notes/v0.5.19.0-alpha.md): "Seen in Action": weapon and Crescendo clips on the cards, your build beside the cards, favourite songs, new achievements, iCloud saves.

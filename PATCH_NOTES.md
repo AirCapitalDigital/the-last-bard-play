@@ -2,6 +2,7 @@
 
 Newest first. Each release also has its own file in `docs/patch_notes/`.
 
+- [Alpha 0.5.19.8](patch_notes/v0.5.19.8-alpha.md): the gear page's buttons sit higher on phones.
 - [Alpha 0.5.19.7](patch_notes/v0.5.19.7-alpha.md): Dabble gives dodge chance, leaving the app from the gear page no longer starts a run.
 - [Alpha 0.5.19.6](patch_notes/v0.5.19.6-alpha.md): the Mirror in categories, controller button icons, the leaderboard's sheets lie on the board.
 - [Alpha 0.5.19.5](patch_notes/v0.5.19.5-alpha.md): the fusion task counts every same-family fusion, LB shows / hides tasks on a controller.

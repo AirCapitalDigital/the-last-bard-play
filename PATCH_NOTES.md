@@ -2,6 +2,7 @@
 
 Newest first. Each release also has its own file in `docs/patch_notes/`.
 
+- [Alpha 0.5.19.10](patch_notes/v0.5.19.10-alpha.md): Run Again from the death screen, a gentler start, Recommended Fountain upgrades.
 - [Alpha 0.5.19.9](patch_notes/v0.5.19.9-alpha.md): titles on the Mirror's page, View inside the skip button, the Closer's portrait fixed.
 - [Alpha 0.5.19.8](patch_notes/v0.5.19.8-alpha.md): the gear page's buttons sit higher on phones.
 - [Alpha 0.5.19.7](patch_notes/v0.5.19.7-alpha.md): Dabble gives dodge chance, leaving the app from the gear page no longer starts a run.

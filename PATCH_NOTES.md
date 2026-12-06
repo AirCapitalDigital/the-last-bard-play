@@ -2,6 +2,7 @@
 
 Newest first. Each release also has its own file in `docs/patch_notes/`.
 
+- [Alpha 0.5.19.13](patch_notes/v0.5.19.13-alpha.md): controller presses count once, Second Verse adds to dropped weapons, one bard per Game Center account.
 - [Alpha 0.5.19.12](patch_notes/v0.5.19.12-alpha.md): long card names keep their full picture, older keepsakes reach the luckiest-finds board.
 - [Alpha 0.5.19.11](patch_notes/v0.5.19.11-alpha.md): one bard on every device, fusions revealed after the first, vanity tabs say NEW, clip fixes.
 - [Alpha 0.5.19.10](patch_notes/v0.5.19.10-alpha.md): Run Again from the death screen, a gentler start, Recommended Fountain upgrades.

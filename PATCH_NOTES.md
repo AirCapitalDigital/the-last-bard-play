@@ -2,6 +2,7 @@
 
 Newest first. Each release also has its own file in `docs/patch_notes/`.
 
+- [Alpha 0.5.19.14](patch_notes/v0.5.19.14-alpha.md): the new talk box with portraits and voices, five dialogue styles, a plain-help Guide, every character rewritten, no spawns in your path, Drum Lord ring gaps.
 - [Alpha 0.5.19.13](patch_notes/v0.5.19.13-alpha.md): controller presses count once, Second Verse adds to dropped weapons, one bard per Game Center account.
 - [Alpha 0.5.19.12](patch_notes/v0.5.19.12-alpha.md): long card names keep their full picture, older keepsakes reach the luckiest-finds board.
 - [Alpha 0.5.19.11](patch_notes/v0.5.19.11-alpha.md): one bard on every device, fusions revealed after the first, vanity tabs say NEW, clip fixes.

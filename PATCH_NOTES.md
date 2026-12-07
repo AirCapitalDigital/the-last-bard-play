@@ -2,6 +2,7 @@
 
 Newest first. Each release also has its own file in `docs/patch_notes/`.
 
+- [Alpha 0.5.19.17](patch_notes/v0.5.19.17-alpha.md): the Journal opens on the Foes page, keepsakes remember the day they were found.
 - [Alpha 0.5.19.16](patch_notes/v0.5.19.16-alpha.md): the iCloud newer-save question is asked once.
 - [Alpha 0.5.19.15](patch_notes/v0.5.19.15-alpha.md): pickups fly to their counters, Echo Events fill the counter live, new pickup sounds, glowing breakables, the camp's top strip.
 - [Alpha 0.5.19.14](patch_notes/v0.5.19.14-alpha.md): the new talk box with portraits and voices, five dialogue styles, a plain-help Guide, every character rewritten, no spawns in your path, Drum Lord ring gaps.

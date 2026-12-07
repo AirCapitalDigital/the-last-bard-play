@@ -2,6 +2,7 @@
 
 Newest first. Each release also has its own file in `docs/patch_notes/`.
 
+- [Alpha 0.5.19.25](patch_notes/v0.5.19.25-alpha.md): festive hats for everyone, Santa and reindeer Husks, holly instead of flowers in the snow.
 - [Alpha 0.5.19.24](patch_notes/v0.5.19.24-alpha.md): the Guide in chapters, and a title screen you can clear.
 - [Alpha 0.5.19.23](patch_notes/v0.5.19.23-alpha.md): every reply on phones, Guide pictures, walk-through camp clutter.
 - [Alpha 0.5.19.22](patch_notes/v0.5.19.22-alpha.md): fixes for a feature in testing.

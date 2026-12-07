@@ -2,6 +2,7 @@
 
 Newest first. Each release also has its own file in `docs/patch_notes/`.
 
+- [Alpha 0.5.19.21](patch_notes/v0.5.19.21-alpha.md): softer wood pickups; XP gems fly as gems.
 - [Alpha 0.5.19.20](patch_notes/v0.5.19.20-alpha.md): the camp's top strip answers a phone tap once.
 - [Alpha 0.5.19.19](patch_notes/v0.5.19.19-alpha.md): fixes for a feature in testing.
 - [Alpha 0.5.19.18](patch_notes/v0.5.19.18-alpha.md): XP orbs fly to the bar in their own colour.

@@ -2,6 +2,7 @@
 
 Newest first. Each release also has its own file in `docs/patch_notes/`.
 
+- [Alpha 0.5.19.27](patch_notes/v0.5.19.27-alpha.md): challengers when you're ready, goblins name the materials they take, no glow on buildings.
 - [Alpha 0.5.19.26](patch_notes/v0.5.19.26-alpha.md): perform on the Amphitheatre stage, goblins steal materials, the Orchestra before the Choir.
 - [Alpha 0.5.19.25](patch_notes/v0.5.19.25-alpha.md): festive hats for everyone, Santa and reindeer Husks, holly instead of flowers in the snow.
 - [Alpha 0.5.19.24](patch_notes/v0.5.19.24-alpha.md): the Guide in chapters, and a title screen you can clear.

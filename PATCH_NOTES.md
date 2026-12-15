@@ -2,6 +2,7 @@
 
 Newest first. Each release also has its own file in `docs/patch_notes/`.
 
+- [Alpha 0.6.0.6](patch_notes/v0.6.0.6-alpha.md): a steadier level-up pace, louder trails of notes, a start-up loading bar.
 - [Alpha 0.6.0.5](patch_notes/v0.6.0.5-alpha.md): calmer burning scenery, Twin Crescendo charges recharge together, bolder Gamble and Tempo Shrines.
 - [Alpha 0.6.0.1](patch_notes/v0.6.0.1-alpha.md): mimic chests, a new Fortune Shrine, phone conversation fixes, a smoother Stone Warden.
 - [Alpha 0.6.0](patch_notes/v0.6.0-alpha.md): "The Town Reborn": the Sanctuary rebuilt as a town, three new companions and companion quests, jump and Phase Dash, the Stone Warden and reworked boons, shrines, day and night, shadows, a customizable HUD, new achievements, a remastered soundtrack and big performance gains.

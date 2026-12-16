@@ -2,6 +2,7 @@
 
 Newest first. Each release also has its own file in `docs/patch_notes/`.
 
+- [Alpha 0.6.0.11](patch_notes/v0.6.0.11-alpha.md): War Paint with a price, Blood and Tally Paint, a Boon slot, better card odds.
 - [Alpha 0.6.0.10](patch_notes/v0.6.0.10-alpha.md): every real run counts toward companions, camps nearer to you, no finds inside a challenger's clearing.
 - [Alpha 0.6.0.9](patch_notes/v0.6.0.9-alpha.md): quieter weapon sounds, steadier advice from Hob, no strikes under the loading screen.
 - [Alpha 0.6.0.8](patch_notes/v0.6.0.8-alpha.md): every sound effect remade, a calmer mix in big fights, new audio sliders, characters leave in style.

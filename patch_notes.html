@@ -20,7 +20,7 @@ code { background:#0e0d1a; border:1px solid var(--line); border-radius:4px; padd
 footer { color:var(--muted); font-size:14px; }
 </style></head><body><main>
 <header><h1>THE LAST BARD</h1><p>Patch notes, newest first. <a href="./">Back to the game</a></p></header>
-<section><span id="v0.6.0.12-alpha"></span><span id="v0.6.0.11-alpha"></span><span id="v0.6.0.10-alpha"></span><span id="v0.6.0.9-alpha"></span><span id="v0.6.0.8-alpha"></span><span id="v0.6.0.7-alpha"></span><span id="v0.6.0.6-alpha"></span><span id="v0.6.0.5-alpha"></span><span id="v0.6.0.1-alpha"></span><h2 id="v0.6.0-alpha">The Last Bard: Alpha 0.6.0</h2>
+<section><span id="v0.6.0.14-alpha"></span><span id="v0.6.0.13-alpha"></span><span id="v0.6.0.12-alpha"></span><span id="v0.6.0.11-alpha"></span><span id="v0.6.0.10-alpha"></span><span id="v0.6.0.9-alpha"></span><span id="v0.6.0.8-alpha"></span><span id="v0.6.0.7-alpha"></span><span id="v0.6.0.6-alpha"></span><span id="v0.6.0.5-alpha"></span><span id="v0.6.0.1-alpha"></span><h2 id="v0.6.0-alpha">The Last Bard: Alpha 0.6.0</h2>
 <p><em>Fixes for phones, and a few surprises.</em></p>
 <p><em>Calmer fires, a fairer Twin, and bolder shrines.</em></p>
 <h3>New</h3>
@@ -47,6 +47,17 @@ footer { color:var(--muted); font-size:14px; }
 <li><strong>A Boon slot in the loadout,</strong> beside the Crescendo: choose any boon you have woken (or none) before a run.</li>
 </ul>
 <p><img src="patch_notes/img/v0.6.0.11/loadout_boon.jpg" alt="The loadout with its new Boon slot beside the Crescendo" loading="lazy"></p>
+<ul>
+<li><strong>Starring a card speaks up:</strong> a short chime and a note at the top of the screen tell you a card is starred and turns up more often (or is unstarred), in the card scene and in every menu.</li>
+</ul>
+<p><img src="patch_notes/img/v0.6.0.14/star_callout.jpg" alt="Starring a card on a level-up" loading="lazy"></p>
+<ul>
+<li><strong>Synergy strings can be switched off:</strong> Settings &gt; Gameplay &gt; &quot;Synergy strings&quot;, or the &quot;Show synergy strings&quot; switch on the pause menu&#x27;s build page.</li>
+</ul>
+<p><img src="patch_notes/img/v0.6.0.14/synergy_toggle.jpg" alt="The synergy strings switch on the pause menu" loading="lazy"></p>
+<ul>
+<li><strong>The bard stays visible.</strong> Your bard is drawn over your own weapon effects now, and shows faintly through a foe standing in front of him. Settings &gt; Graphics &gt; &quot;Keep the bard visible&quot; turns it off.</li>
+</ul>
 <h3>Changes</h3>
 <ul>
 <li><strong>Press Start, Bard is the first song</strong> a new bard hears, and it is yours from the start.</li>
@@ -103,6 +114,12 @@ footer { color:var(--muted); font-size:14px; }
 <li>The HUD toolbar can show or hide the skip-song button.</li>
 <li>The Helm of Echoes is a closed helm with a faceplate.</li>
 <li>Eight new loading tips about cards and War Paint.</li>
+<li><strong>On the title screen, the three dots under the leaderboard are buttons:</strong> tap one to see Longest Run, Most Foes or Highest Level.</li>
+<li><strong>Rowan and Morwen come sooner.</strong> They no longer wait for a number of runs: Rowan needs Kage at your side, Andy in the Sanctuary and some Echoes spent at the Fountain; Morwen needs Rowan and more Echoes spent. Every real run counts now, not only the ones that ended in a fall.</li>
+<li><strong>Andy&#x27;s shop and War Paint wait for his Hunting Lodge.</strong> Until it is built they show a padlock and say what they need.</li>
+<li><strong>The Air boon&#x27;s trail is calmer:</strong> it no longer stretches far behind you or covers the bard as the boon levels up.</li>
+<li>The ECHO callout from your Crescendo shows once a run, not every time.</li>
+<li>Lifebloom now reads &quot;Hearts from breakables +1.2%&quot;.</li>
 </ul>
 <h3>Fixes</h3>
 <ul>
@@ -124,6 +141,21 @@ footer { color:var(--muted); font-size:14px; }
 <li>A black strip of ground that could appear on the floor (most often on iPhone).</li>
 <li>The Smash Everything tour and the level-up cards could open on top of each other.</li>
 <li>Sailing to Ember Island on Jad&#x27;s boat could send you back to the title screen instead of the island.</li>
+<li><strong>The game no longer runs out of memory while it starts on phones.</strong> It used to need almost 4 GB for a moment while loading behind the studio logo, which closed the game on many Android phones halfway through the intro. It now needs about a fifth of that and loads faster.</li>
+<li>Song descriptions on the harp no longer run out of their boxes on phones.</li>
+<li><strong>The Hunting Lodge&#x27;s yard:</strong> the smokehouse, tanning frame and game rack no longer stand inside the fence.</li>
+</ul>
+<p><img src="patch_notes/img/v0.6.0.14/lodge_yard.jpg" alt="The Hunting Lodge yard with everything inside its fence" loading="lazy"></p>
+<ul>
+<li>On phones, Andy&#x27;s hunt rank in the pause menu sits beside the tabs instead of over the page.</li>
+<li>Weapon pictures on level-up cards should no longer show other icons cut in half on some phones.</li>
+</ul>
+<h3>Performance</h3>
+<ul>
+<li><strong>Smoother late game.</strong> The huge summoning waves after about 24 minutes no longer drop a thousand foes in a single frame: they land over a few frames instead, so there is no hitch. The horde is just as big.</li>
+<li><strong>Fewer stutters everywhere.</strong> The worst frames are 1 to 3 ms shorter in big fights, while walking into new land and with heavy pattern weapons. The ground no longer catches up in a jerk while you walk.</li>
+<li><strong>The Tambourine and other thrown weapons are far cheaper to draw:</strong> a full build with the Tambourine went from about 64 to 95 fps in our tests.</li>
+<li><strong>Lighter everyday effects:</strong> damage numbers, hit sounds, XP and Echo pickups, Echo Rain, Echo Events, boon effects and the HUD all cost less each frame.</li>
 </ul></section>
 <section><h2 id="v0.6.0-alpha">The Last Bard: Alpha 0.6.0 &quot;The Town Reborn&quot;</h2>
 <p><em>The biggest update yet: the Sanctuary rebuilt as a living town, three new companions, the jump, four reworked Elemental Boons, shrines in the wilds, day and night, real shadows, a remastered soundtrack and a faster game everywhere.</em></p>

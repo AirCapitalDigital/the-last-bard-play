@@ -2,6 +2,8 @@
 
 Newest first. Each release also has its own file in `docs/patch_notes/`.
 
+- [Alpha 0.6.0.14](patch_notes/v0.6.0.14-alpha.md): smoother late game and fewer stutters, the bard drawn over his own effects, a chime for starred cards, Rowan and Morwen sooner.
+- [Alpha 0.6.0.13](patch_notes/v0.6.0.13-alpha.md): far less memory while the game starts on phones, clickable leaderboard dots on the title screen.
 - [Alpha 0.6.0.12](patch_notes/v0.6.0.12-alpha.md): Jad's boat takes you to Ember Island again instead of the title screen.
 - [Alpha 0.6.0.11](patch_notes/v0.6.0.11-alpha.md): War Paint with a price, Blood and Tally Paint, a Boon slot, better card odds.
 - [Alpha 0.6.0.10](patch_notes/v0.6.0.10-alpha.md): every real run counts toward companions, camps nearer to you, no finds inside a challenger's clearing.

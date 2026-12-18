@@ -2,6 +2,7 @@
 
 Newest first. Each release also has its own file in `docs/patch_notes/`.
 
+- [Alpha 0.6.1.1](patch_notes/v0.6.1.1-alpha.md): your shadow on the Crucible's pillar tops, easier landings, arrows to off-screen power-ups and the last foes, Ember Island jumps fixed, the floor keeping up far out, a save-switch crash fixed.
 - [Alpha 0.6.1.0 "Up High"](patch_notes/v0.6.1.0-alpha.md): the Crucible rebuilt around the double jump (45 waves, perches, updraft vents, floods), armour in ten metals and the Wizard Hat (g), a bard who turns cleanly in every menu, Hob builds for you.
 - [Alpha 0.6.0.14](patch_notes/v0.6.0.14-alpha.md): smoother late game and fewer stutters, the bard drawn over his own effects, a chime for starred cards, Rowan and Morwen sooner.
 - [Alpha 0.6.0.13](patch_notes/v0.6.0.13-alpha.md): far less memory while the game starts on phones, clickable leaderboard dots on the title screen.

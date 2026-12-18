@@ -2,6 +2,7 @@
 
 Newest first. Each release also has its own file in `docs/patch_notes/`.
 
+- [Alpha 0.6.1.3](patch_notes/v0.6.1.3-alpha.md): a new pause menu (Build, Gear around your bard, Change Gear, Foes, a staff that plays the song with a skip button), settings with short names and seven tabs, companions who take their time, Osric by his shed.
 - [Alpha 0.6.1.2](patch_notes/v0.6.1.2-alpha.md): runs with a boon trial count on the leaderboard again (10 restored), a difficulty setting stuck from older builds is reset.
 - [Alpha 0.6.1.1](patch_notes/v0.6.1.1-alpha.md): your shadow on the Crucible's pillar tops, easier landings, arrows to off-screen power-ups and the last foes, Ember Island jumps fixed, the floor keeping up far out, a save-switch crash fixed.
 - [Alpha 0.6.1.0 "Up High"](patch_notes/v0.6.1.0-alpha.md): the Crucible rebuilt around the double jump (45 waves, perches, updraft vents, floods), armour in ten metals and the Wizard Hat (g), a bard who turns cleanly in every menu, Hob builds for you.

@@ -20,7 +20,7 @@ code { background:#0e0d1a; border:1px solid var(--line); border-radius:4px; padd
 footer { color:var(--muted); font-size:14px; }
 </style></head><body><main>
 <header><h1>THE LAST BARD</h1><p>Patch notes, newest first. <a href="./">Back to the game</a></p></header>
-<section><span id="v0.6.1.5-alpha"></span><span id="v0.6.1.4-alpha"></span><span id="v0.6.1.3-alpha"></span><span id="v0.6.1.2-alpha"></span><span id="v0.6.1.1-alpha"></span><span id="v0.6.1.0-alpha"></span><h2 id="v0.6.1-alpha">The Last Bard: Alpha 0.6.1 &quot;Up High&quot;</h2>
+<section><span id="v0.6.1.6-alpha"></span><span id="v0.6.1.5-alpha"></span><span id="v0.6.1.4-alpha"></span><span id="v0.6.1.3-alpha"></span><span id="v0.6.1.2-alpha"></span><span id="v0.6.1.1-alpha"></span><span id="v0.6.1.0-alpha"></span><h2 id="v0.6.1-alpha">The Last Bard: Alpha 0.6.1 &quot;Up High&quot;</h2>
 <p><em>The Crucible rebuilt around the double jump, armour in ten metals, a bard who turns cleanly, and a Sanctuary that is easier to find your way in.</em></p>
 <p><em>Easier landings in the Crucible, arrows to the last foes, and a floor that keeps up far from home.</em></p>
 <h3>Fixes</h3>
@@ -30,6 +30,8 @@ footer { color:var(--muted); font-size:14px; }
 <li>The old rare Steel Greaves are now called Mirror Greaves (yours are kept), so the Steel Armour set has greaves of its own.</li>
 <li><strong>Far from the start, the ground keeps up.</strong> Running fast deep into a long run could leave plain or near-black squares on the floor. The floor now paints faster while there is unpainted ground in view, and anything still waiting shows its real colours.</li>
 <li><strong>Switching saves soon after launch could crash the game on phones.</strong> Switching now waits behind the loading screen until the game has finished loading.</li>
+<li><strong>On phones, a lesson card could leave the game paused behind a dark screen with no button.</strong> This hit the Relaxed Mode reminder at the start of every Relaxed run, the Crescendo lesson after the Resonant Stone and the Gear lesson at your first gear chest. Every card now shows in full with its button.</li>
+<li><strong>The camp menu&#x27;s Leave option (Exit to Title and Quit Game) is back.</strong></li>
 </ul>
 <h3>The Crucible, rebuilt</h3>
 <p><img src="patch_notes/img/v0.6.1.0/arena.jpg" alt="The new caldera: perches, vents and ledges" loading="lazy"></p>
@@ -122,6 +124,9 @@ footer { color:var(--muted); font-size:14px; }
 <li><strong>Every wave is 15% smaller.</strong> The 45-wave climb had made each wave about a third bigger than the same wave used to be. The rewards for each wave are unchanged.</li>
 <li><strong>No more chasing the last few foes around the edges.</strong> Once a wave is down to its last three foes, with no boss or champion left, the mountain takes the stragglers after a few seconds. Magma Mortars, Flicker Imps and anything far from you burst in forge fire. They still count as kills, and their XP and drops come as usual. The little Cinder Ticks that imps summon no longer keep a wave going.</li>
 <li><strong>The Pyre Warden&#x27;s conduits now show their tethers to him,</strong> so you can see why he is shielded. Break them first.</li>
+<li><strong>The Crucible is being rebuilt,</strong> and a note now says so when you enter. Expect it to change over the next updates.</li>
+<li><strong>Updraft vents now catch you as you float down onto them,</strong> so you can ride from one vent to the next without landing. They also send up steam and have their own sounds.</li>
+<li><strong>Landing in the lava ring right beside its bank slides you onto the bank</strong> instead of burning you.</li>
 </ul>
 <h3>Ember Island</h3>
 <ul>
@@ -151,6 +156,8 @@ footer { color:var(--muted); font-size:14px; }
 <ul>
 <li><strong>Runs with a boon trial count again.</strong> Trying the boons at the stones after the Stone Warden kept you safe in a way the leaderboard mistook for cheating, so the whole run was left off the boards. Those runs are ranked now, and the 10 runs this affected have been put back on the boards.</li>
 <li><strong>A difficulty setting stuck from older builds is reset.</strong> On older desktop builds, a key could open the difficulty sliders, and one nudge was saved for good: every later run was left off the boards, with no way to change it back. The sliders now always load at their normal values, so your runs count again. Relaxed mode is unchanged and still unranked.</li>
+<li><strong>The leaderboards have been rebuilt</strong> in the same style as the pause menu, in the Sanctuary and on the title screen. Your own rank stays pinned on screen, Near Me shows the bards around you, each run opens into a card with its details, and there are new statistics.</li>
+<li><strong>Setting up your bard&#x27;s name is clearer,</strong> with an on-screen keyboard for controllers.</li>
 </ul>
 <h3>A new pause menu</h3>
 <p><img src="patch_notes/img/v0.6.1.3/build.jpg" alt="The Build page: weapons, boosts, the boon and your recipes" loading="lazy"></p>
@@ -208,6 +215,20 @@ footer { color:var(--muted); font-size:14px; }
 <h3>Saves</h3>
 <ul>
 <li><strong>In the browser version, Paste on the Save Backups screen now works</strong> with a save code copied from somewhere else, and on a touchscreen the screen no longer keeps jumping back to the Copy Save Code button.</li>
+</ul>
+<h3>Jumping and landing</h3>
+<ul>
+<li><strong>A jump pressed just before you land now happens the moment you touch down,</strong> instead of being lost. Hopping from pillar to pillar no longer has a pause on each one.</li>
+<li><strong>You can still jump for a moment after stepping off a ledge or a pillar,</strong> and the double jump is still there after it.</li>
+<li><strong>An early double jump always carries you high enough to land on a pillar.</strong></li>
+<li><strong>Pressing jump quickly several times no longer sets off the phase dash by accident.</strong></li>
+<li><strong>Landing on a pillar or a roof now feels like landing on the ground,</strong> with dust, sound and a push on nearby foes that grow with the height of the fall.</li>
+<li><strong>A ring now shows where you will land</strong> while you are high up: gold over a pillar or a roof you will land on, and red over lava in the Crucible.</li>
+<li><strong>Gliding now looks and sounds different from falling,</strong> so you can tell your hold is working.</li>
+</ul>
+<h3>Relaxed Mode</h3>
+<ul>
+<li><strong>Relaxed runs now earn half the usual Echoes</strong> (they earned three quarters).</li>
 </ul></section>
 <section><span id="v0.6.0.14-alpha"></span><span id="v0.6.0.13-alpha"></span><span id="v0.6.0.12-alpha"></span><span id="v0.6.0.11-alpha"></span><span id="v0.6.0.10-alpha"></span><span id="v0.6.0.9-alpha"></span><span id="v0.6.0.8-alpha"></span><span id="v0.6.0.7-alpha"></span><span id="v0.6.0.6-alpha"></span><span id="v0.6.0.5-alpha"></span><span id="v0.6.0.1-alpha"></span><h2 id="v0.6.0-alpha">The Last Bard: Alpha 0.6.0</h2>
 <p><em>Fixes for phones, and a few surprises.</em></p>

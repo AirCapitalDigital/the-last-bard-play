@@ -2,6 +2,7 @@
 
 Newest first. Each release also has its own file in `docs/patch_notes/`.
 
+- [Alpha 0.6.1.6](patch_notes/v0.6.1.6-alpha.md): smoother jumps and landings, a landing ring, vents you can chain, a rebuilt leaderboard, Relaxed runs at half the Echoes, and phones no longer stuck on a lesson card.
 - [Alpha 0.6.1.5](patch_notes/v0.6.1.5-alpha.md): Crucible waves 15% smaller, the last few stragglers taken by the mountain, the Pyre Warden's tethers shown, and pasting a save code in the browser.
 - [Alpha 0.6.1.4](patch_notes/v0.6.1.4-alpha.md): Mimic Whelps and two Mimic hats, your Companion, Pet and Crescendo on the Gear page, leaving in two presses, steadier pillar landings, stronger evolutions for Andy, companions who wait for their house.
 - [Alpha 0.6.1.3](patch_notes/v0.6.1.3-alpha.md): a new pause menu (Build, Gear around your bard, Change Gear, Foes, a staff that plays the song with a skip button), settings with short names and seven tabs, companions who take their time, Osric by his shed.

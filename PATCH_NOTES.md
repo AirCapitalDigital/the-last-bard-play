@@ -2,7 +2,7 @@
 
 Newest first. Each release also has its own file in `docs/patch_notes/`.
 
-- [Alpha 0.6.1.5](patch_notes/v0.6.1.5-alpha.md): Crucible waves 15% smaller, the last few stragglers taken by the mountain, the Pyre Warden's tethers shown.
+- [Alpha 0.6.1.5](patch_notes/v0.6.1.5-alpha.md): Crucible waves 15% smaller, the last few stragglers taken by the mountain, the Pyre Warden's tethers shown, and pasting a save code in the browser.
 - [Alpha 0.6.1.4](patch_notes/v0.6.1.4-alpha.md): Mimic Whelps and two Mimic hats, your Companion, Pet and Crescendo on the Gear page, leaving in two presses, steadier pillar landings, stronger evolutions for Andy, companions who wait for their house.
 - [Alpha 0.6.1.3](patch_notes/v0.6.1.3-alpha.md): a new pause menu (Build, Gear around your bard, Change Gear, Foes, a staff that plays the song with a skip button), settings with short names and seven tabs, companions who take their time, Osric by his shed.
 - [Alpha 0.6.1.2](patch_notes/v0.6.1.2-alpha.md): runs with a boon trial count on the leaderboard again (10 restored), a difficulty setting stuck from older builds is reset.

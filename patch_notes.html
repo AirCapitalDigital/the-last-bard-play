@@ -20,7 +20,7 @@ code { background:#0e0d1a; border:1px solid var(--line); border-radius:4px; padd
 footer { color:var(--muted); font-size:14px; }
 </style></head><body><main>
 <header><h1>THE LAST BARD</h1><p>Patch notes, newest first. <a href="./">Back to the game</a></p></header>
-<section><span id="v0.6.1.14-alpha"></span><span id="v0.6.1.13-alpha"></span><span id="v0.6.1.12-alpha"></span><span id="v0.6.1.11-alpha"></span><span id="v0.6.1.10-alpha"></span><span id="v0.6.1.9-alpha"></span><span id="v0.6.1.8-alpha"></span><span id="v0.6.1.7-alpha"></span><span id="v0.6.1.6-alpha"></span><span id="v0.6.1.5-alpha"></span><span id="v0.6.1.4-alpha"></span><span id="v0.6.1.3-alpha"></span><span id="v0.6.1.2-alpha"></span><span id="v0.6.1.1-alpha"></span><span id="v0.6.1.0-alpha"></span><h2 id="v0.6.1-alpha">The Last Bard: Alpha 0.6.1 &quot;Up High&quot;</h2>
+<section><span id="v0.6.1.15-alpha"></span><span id="v0.6.1.14-alpha"></span><span id="v0.6.1.13-alpha"></span><span id="v0.6.1.12-alpha"></span><span id="v0.6.1.11-alpha"></span><span id="v0.6.1.10-alpha"></span><span id="v0.6.1.9-alpha"></span><span id="v0.6.1.8-alpha"></span><span id="v0.6.1.7-alpha"></span><span id="v0.6.1.6-alpha"></span><span id="v0.6.1.5-alpha"></span><span id="v0.6.1.4-alpha"></span><span id="v0.6.1.3-alpha"></span><span id="v0.6.1.2-alpha"></span><span id="v0.6.1.1-alpha"></span><span id="v0.6.1.0-alpha"></span><h2 id="v0.6.1-alpha">The Last Bard: Alpha 0.6.1 &quot;Up High&quot;</h2>
 <p><em>The Crucible rebuilt around the double jump, armour in ten metals, a bard who turns cleanly, and a Sanctuary that is easier to find your way in.</em></p>
 <p><em>Easier landings in the Crucible, arrows to the last foes, and a floor that keeps up far from home.</em></p>
 <h3>Fixes</h3>
@@ -43,6 +43,10 @@ footer { color:var(--muted); font-size:14px; }
 <li>A Lute Goblin carrying a stolen chest when a run ends no longer leaves the chest behind in memory.</li>
 <li><strong>Controllers work on the title screen again.</strong> In 0.6.1.13 the d-pad moved only once, and A and B did nothing, on the title screen and its What&#x27;s New board. Every button works again.</li>
 <li>The Harvest Song&#x27;s golden ring now always breaks the houses and ruins in its reach. Before, a building the first wave had touched sometimes stayed standing.</li>
+<li>Leaving the pause menu open for a long time no longer makes the game stutter afterwards.</li>
+<li>Four card choices, such as a Crescendo Shrine&#x27;s, always sit in one row and never need a scroll bar.</li>
+<li>Every button in the HUD toolbar now says what it shows.</li>
+<li>Older saves that found the Crescendo before the Stone Warden have every boon stone awake, with no shards needed.</li>
 </ul>
 <h3>The Crucible, rebuilt</h3>
 <p><img src="patch_notes/img/v0.6.1.0/arena.jpg" alt="The new caldera: perches, vents and ledges" loading="lazy"></p>
@@ -345,6 +349,32 @@ footer { color:var(--muted); font-size:14px; }
 <li>Fixed several smaller memory leaks, including ones that grew a little every time you went between the camp and a run.</li>
 <li>Late-game frames are faster: about 10 to 15% in the busiest fights on desktop.</li>
 <li>Hidden menus and empty overlays no longer cost anything to draw.</li>
+</ul>
+<h3>Graphics</h3>
+<ul>
+<li><strong>The PC and Steam Deck versions now draw with Vulkan.</strong> Late-game fights run about a quarter to a third faster on the same hardware, and the game uses half as much texture memory. Everything looks the same as before.</li>
+<li><strong>New setting: Settings &gt; Graphics &gt; Renderer.</strong> You can switch between Vulkan and Compatibility (OpenGL). The change applies after a restart.</li>
+<li>If a computer can&#x27;t run Vulkan, or a Vulkan start goes wrong, the game switches itself to Compatibility and tells you.</li>
+</ul>
+<h3>Controllers</h3>
+<ul>
+<li><strong>In the Sanctuary and on Ember Island, A now jumps and X uses what is highlighted.</strong> Before, A did both, so jumping near people and props kept opening them.</li>
+<li>Clicking the left stick in the Sanctuary no longer freezes the bard and hides the buttons.</li>
+<li>On the title screen, LB and RB turn the live leaderboard, and their buttons show beside it.</li>
+<li>LB and RB turn the pause menu&#x27;s pages even while level-up cards wait underneath.</li>
+<li>Pressing LB straight after RB no longer loses the second press.</li>
+<li>During a scene in the Sanctuary, A answers the conversation instead of skipping it, and the d-pad picks a reply.</li>
+<li>Turning a menu page no longer turns the d-pad into walking for a moment.</li>
+<li>A menu opened by touch on a Steam Deck takes the first controller press.</li>
+<li>On Steam, one button press no longer counts twice on some screens.</li>
+</ul>
+<h3>Touch</h3>
+<ul>
+<li>Scrolling a list no longer flips the switch under your thumb.</li>
+<li>One tap no longer skips and closes the planting and shard scenes.</li>
+<li>The first touch in the Sanctuary moves the bard straight away.</li>
+<li>Din ledger cards act when you lift your finger, so starting a scroll on them is safe.</li>
+<li>The Crescendo Side: Left setting works with the grouped touch buttons.</li>
 </ul></section>
 <section><span id="v0.6.0.14-alpha"></span><span id="v0.6.0.13-alpha"></span><span id="v0.6.0.12-alpha"></span><span id="v0.6.0.11-alpha"></span><span id="v0.6.0.10-alpha"></span><span id="v0.6.0.9-alpha"></span><span id="v0.6.0.8-alpha"></span><span id="v0.6.0.7-alpha"></span><span id="v0.6.0.6-alpha"></span><span id="v0.6.0.5-alpha"></span><span id="v0.6.0.1-alpha"></span><h2 id="v0.6.0-alpha">The Last Bard: Alpha 0.6.0</h2>
 <p><em>Fixes for phones, and a few surprises.</em></p>
